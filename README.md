@@ -106,7 +106,7 @@ The dataset contains **3,200 records across 19 clinical and administrative attri
 ### 9. Project Files
 
 - **Dataset:** [Pulmonology Centre Data.csv](./Pulmonology%20Centre%20data.csv)
-- **Power BI Dashboard:** Power BI (.pbix) project file – link to be added.
+- **Power BI Dashboard:** [Download Power BI Project](./Graduation%20Project.pbix)
 - **Project Documentation:** To be added if available.
 
 ---
